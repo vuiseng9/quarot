@@ -21,9 +21,13 @@ def remove_unwanted_pytorch_nvcc_flags():
 
 def get_cuda_arch_flags():
     return [
-        '-gencode', 'arch=compute_75,code=sm_75',  # Turing
-        '-gencode', 'arch=compute_80,code=sm_80',  # Ampere
-        '-gencode', 'arch=compute_86,code=sm_86',  # Ampere
+        # '-gencode', 'arch=compute_75,code=sm_75',  # Turing
+        # '-gencode', 'arch=compute_80,code=sm_80',  # Ampere
+        # '-gencode', 'arch=compute_86,code=sm_86',  # Ampere
+        # '-gencode', 'arch=compute_89,code=sm_89',  # Ada
+        '-gencode', 'arch=compute_90,code=sm_90',  # Hopper
+        '-gencode', 'arch=compute_100,code=sm_100', # Blackwell
+        '-gencode', 'arch=compute_120,code=sm_120'  # Blackwell
     ]
     
 def third_party_cmake():
